@@ -1,6 +1,6 @@
 # BRUSAN · Arena & Silicio (Antigravity Theme)
 
-Skin oscuro oficial de **BRUSAN · Desarrollo Visual** para **Antigravity App**, basado en los lineamientos canónicos de **Arena & Silicio v1.2** ([brusan.ar/marca](https://brusan.ar/marca)).
+Skin oscuro oficial de **BRUSAN · Desarrollo Visual** para **Antigravity App** y **Antigravity CLI**, basado en los lineamientos canónicos de **Arena & Silicio v1.2** ([brusan.ar/marca](https://brusan.ar/marca)).
 
 El sistema es estrictamente **modo oscuro único**.
 
@@ -17,28 +17,28 @@ El sistema es estrictamente **modo oscuro único**.
 | Código inline | Cobalto Pico | `#58C2F5` |
 | Error | Error editorial | `#E8A0A0` |
 
-## Presets incluidos
+## Antigravity App (escritorio `v2.42.0+`)
+
+Incluye dos presets oscuros con la misma paleta y sintaxis alineada al tema oficial de VS Code de BRUSAN:
 
 - **BRUSAN · Arena & Silicio:** fondo Mineral en vetas Dorado Silíceo y Cobalto Industrial.
 - **BRUSAN · Farol:** escena nocturna del farol en el muelle, fundida sin costura hacia niebla `#121110`.
 
-Ambos presets comparten la paleta y el resaltado de sintaxis alineado al tema oficial de VS Code de BRUSAN, con contraste WCAG AA verificado en todas las combinaciones.
-
-## Superficies
+Superficies incluidas:
 
 - `home`: encuadre horizontal adaptado a la máscara vertical de la vista de inicio.
 - `chat`: fondo atenuado para lectura prolongada sin perder textura ni carácter.
 - `chatColumn`: velo horizontal arquitectónico en `#121110` con rieles de `1px` en Blanco Humo y acentos Dorado Silíceo (arriba) y Cobalto Industrial (abajo). Respeta `prefers-reduced-motion: reduce`.
 
-## Instalación rápida
+### Instalación en Antigravity App
 
-### Con Antigravity CLI (`agy`)
+Este comando instala el plugin de la **app de escritorio** (con los 2 presets y wallpapers). No agrega esquemas al selector `/theme` de la CLI porque App y CLI usan sistemas de temas separados.
 
 ```bash
 agy plugin install https://github.com/davidbrum25/brusan-antigravity-theme
 ```
 
-### Manual con `git clone`
+Alternativa manual con `git clone`:
 
 Linux / macOS:
 
@@ -52,15 +52,33 @@ Windows (PowerShell):
 git clone https://github.com/davidbrum25/brusan-antigravity-theme.git "$env:USERPROFILE\.gemini\config\plugins\brusan-arena-silicio"
 ```
 
-### Activación
+Activación en Antigravity App:
 
 1. Abrí **Plugins > Installed > BRUSAN · Arena & Silicio**.
 2. Hacé clic en **Apply** en el preset que prefieras bajo **Themes**.
 3. Podés cambiar de preset o volver a `Default` en cualquier momento desde **Settings > Appearance > Preset**.
 
+## Antigravity CLI (`v1.6.1+`)
+
+Antigravity CLI carga esquemas nativos de terminal desde `~/.gemini/antigravity-cli/themes/`.
+
+### Importación directa desde GitHub
+
+Dentro de una sesión interactiva de `agy`:
+
+```text
+/theme import https://github.com/davidbrum25/brusan-antigravity-theme/blob/main/cli/brusan-arena-silicio.json
+```
+
+### Instalación manual
+
+Copiá `cli/brusan-arena-silicio.json` en `~/.gemini/antigravity-cli/themes/brusan-arena-silicio.json` y seleccionalo con `/theme` (o `/theme "BRUSAN · Arena & Silicio"`). Incluye `paintScreen: true` para pintar fondo `#121110`, texto `#F4F1EA` y cursor `#D4A359`.
+
 ## Compatibilidad
 
-Requiere **Antigravity App `v2.42.0+`** (aplicación de escritorio local). Los plugins de tema todavía no están soportados en **Antigravity Web**.
+- **Antigravity App `v2.42.0+`:** soportado (plugin completo con 2 presets y wallpapers).
+- **Antigravity CLI `v1.6.1+`:** soportado (esquema nativo `cli/brusan-arena-silicio.json`).
+- **Antigravity Web:** todavía no soporta plugins de tema.
 
 ## Licencia
 
