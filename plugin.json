@@ -1,0 +1,13 @@
+{
+  "name": "brusan-arena-silicio",
+  "displayName": "BRUSAN · Arena & Silicio",
+  "description": "Skin oscuro oficial de BRUSAN (Arena & Silicio v1.2): Negro Grafito, Dorado Silíceo y Cobalto Industrial con fondos Mineral y Farol y columna editorial.",
+  "version": "1.2.0",
+  "author": {
+    "name": "BRUSAN · Desarrollo Visual",
+    "url": "https://brusan.ar"
+  },
+  "homepage": "https://brusan.ar/marca",
+  "repository": "https://github.com/davidbrum25/brusan-antigravity-theme",
+  "logo": "assets/logo.svg"
+}

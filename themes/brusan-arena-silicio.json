@@ -1,0 +1,62 @@
+{
+  "id": "brusan-arena-silicio",
+  "label": "BRUSAN · Arena & Silicio",
+  "mode": "dark",
+  "seeds": {
+    "background": "#121110",
+    "foreground": "#F4F1EA",
+    "primary": "#D4A359",
+    "primaryForeground": "#121110",
+    "codeForeground": "#58C2F5",
+    "sidebar": "#1E1B17",
+    "card": "#24201B",
+    "homeGlow": "#D4A3592E",
+    "border": "#F4F1EA14",
+    "cardBorder": "#F4F1EA1F",
+    "link": "#D4A359",
+    "success": "#8EAF86",
+    "warning": "#E8BF7E",
+    "error": "#E8A0A0",
+    "sidebarStrong": "#181613",
+    "cardStrong": "#29241E",
+    "borderStrong": "#F4F1EA4D",
+    "cardBorderStrong": "#D4A35966"
+  },
+  "syntax": {
+    "comment": "#8F8D89",
+    "punctuation": "#A5A39E",
+    "property": "#E5E1D8",
+    "deleted": "#E8A0A0",
+    "inserted": "#8EAF86",
+    "tag": "#D4A359",
+    "constant": "#E8BF7E",
+    "number": "#E8BF7E",
+    "string": "#8EAF86",
+    "attrName": "#58C2F5",
+    "builtin": "#58C2F5",
+    "operator": "#A5A39E",
+    "variable": "#E5E1D8",
+    "attrValue": "#8EAF86",
+    "keyword": "#D4A359",
+    "function": "#F4F1EA",
+    "className": "#58C2F5",
+    "regex": "#CCADCE"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/brusan-mineral-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/brusan-mineral-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chatColumn": {
+      "src": "assets/brusan-chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
