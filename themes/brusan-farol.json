@@ -44,17 +44,17 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/brusan-farol-home.webp",
+      "src": "assets/brusan-farol-home.svg",
       "rendering": "auto",
       "opacity": 1
     },
     "chat": {
-      "src": "assets/brusan-farol-chat.webp",
+      "src": "assets/brusan-farol-chat.svg",
       "rendering": "auto",
       "opacity": 1
     },
     "chatColumn": {
-      "src": "assets/brusan-chat-column.svg",
+      "src": "assets/brusan-farol-chat-column.svg",
       "rendering": "auto",
       "opacity": 1
     }

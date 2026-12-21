@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="veil-asym" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#121110" stop-opacity="0"/>
+      <stop offset="3%" stop-color="#121110" stop-opacity="0.56"/>
+      <stop offset="7%" stop-color="#121110" stop-opacity="0.78"/>
+      <stop offset="52%" stop-color="#121110" stop-opacity="0.78"/>
+      <stop offset="78%" stop-color="#121110" stop-opacity="0.72"/>
+      <stop offset="91%" stop-color="#121110" stop-opacity="0.50"/>
+      <stop offset="96.5%" stop-color="#121110" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#121110" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rail-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4F1EA" stop-opacity="0"/>
+      <stop offset="8%" stop-color="#F4F1EA" stop-opacity="0.14"/>
+      <stop offset="92%" stop-color="#F4F1EA" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F4F1EA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold-seg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4A359" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#D4A359" stop-opacity="0.55"/>
+      <stop offset="75%" stop-color="#D4A359" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D4A359" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cobalt-seg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2589BD" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#2589BD" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#2589BD" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2589BD" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+@keyframes rail-breathe {
+  0%, 100% { opacity: 0.65; }
+  50% { opacity: 1; }
+}
+.accent-rail { animation: rail-breathe 16s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}
+  </style>
+  <rect x="0" y="0" width="1000" height="1000" fill="url(#veil-asym)"/>
+  <line x1="30" y1="0" x2="30" y2="1000" stroke="url(#rail-v)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+  <line x1="970" y1="0" x2="970" y2="1000" stroke="url(#rail-v)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+  <g class="accent-rail">
+    <line x1="30" y1="75" x2="30" y2="235" stroke="url(#gold-seg)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    <line x1="970" y1="75" x2="970" y2="235" stroke="url(#gold-seg)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    <line x1="30" y1="765" x2="30" y2="915" stroke="url(#cobalt-seg)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    <line x1="970" y1="765" x2="970" y2="915" stroke="url(#cobalt-seg)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+  </g>
+</svg>

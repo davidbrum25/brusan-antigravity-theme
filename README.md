@@ -22,13 +22,13 @@ El sistema es estrictamente **modo oscuro único**.
 Incluye dos presets oscuros con la misma paleta y sintaxis alineada al tema oficial de VS Code de BRUSAN:
 
 - **BRUSAN · Arena & Silicio:** fondo Mineral en vetas Dorado Silíceo y Cobalto Industrial.
-- **BRUSAN · Farol:** escena nocturna del farol en el muelle, fundida sin costura hacia niebla `#121110`.
+- **BRUSAN · Farol:** escena nocturna animada del farol en el muelle anclada a la derecha (visible también en ventanas angostas), con glow dorado en dos armónicos, reflejo pulsante en el agua, bichitos de luz orbitando, lluvia suave con destellos cálidos en el cono de luz y ondas de gotas en el río.
 
 Superficies incluidas:
 
-- `home`: encuadre horizontal adaptado a la máscara vertical de la vista de inicio.
-- `chat`: fondo atenuado para lectura prolongada sin perder textura ni carácter.
-- `chatColumn`: velo horizontal arquitectónico en `#121110` con rieles de `1px` en Blanco Humo y acentos Dorado Silíceo (arriba) y Cobalto Industrial (abajo). Respeta `prefers-reduced-motion: reduce`.
+- `home`: encuadre horizontal adaptado a la máscara vertical de la vista de inicio (en **Farol**, anclado arriba a la derecha para mantenerse visible en ventanas angostas).
+- `chat`: fondo atenuado para lectura prolongada sin perder textura ni carácter (en **Farol**, anclado abajo a la derecha con animación atmosférica continua).
+- `chatColumn`: velo horizontal arquitectónico en `#121110` con rieles de `1px` en Blanco Humo y acentos Dorado Silíceo (arriba) y Cobalto Industrial (abajo). En **Farol** usa un velo asimétrico más abierto a la derecha para dejar ver el farol en ventanas angostas. Respeta `prefers-reduced-motion: reduce`.
 
 ### Instalación en Antigravity App
 
